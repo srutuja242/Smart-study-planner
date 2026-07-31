@@ -1,0 +1,45 @@
+prompt 
+
+Create a simple full-stack website called "Smart Study Planner AI".
+
+Use:
+Frontend:
+HTML, CSS, JavaScript
+
+Backend:
+Simple Java Spring Boot API
+
+
+The website should allow students to enter:
+
+- Topics
+- Exam date
+- Daily study hours
+- Weak topics
+
+
+Generate a personalized day-by-day study plan by:
+
+- Prioritizing weak topics
+- Giving more time to difficult topics
+- Adding revision sessions
+- Creating realistic daily tasks
+
+
+Design requirements:
+
+- Modern student-friendly UI
+- Glass cards
+- Blue-purple gradient theme
+- Animated background
+- Typing effect
+- Floating study icons
+- Smooth animations
+- Progress tracker
+- Dark mode
+
+
+Keep the backend simple:
+Only create one API for generating the study plan.
+
+Make the website easy for students to understand and use. so build and give me code
